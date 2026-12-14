@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <title>我们结婚啦 | 黄洁 & 孙君君的婚礼邀请</title>
+  <meta name="description" content="2027年1月23日，诚邀您见证我们的幸福时刻">
+  <meta property="og:title" content="我们结婚啦 | 黄洁 & 孙君君的婚礼邀请">
+  <meta property="og:description" content="2027年1月23日，诚邀您见证我们的幸福时刻">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --gold:#c5a059; --rose:#d8a7a7; --ink:#4a3f3b; --ivory:#faf7f2; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--ivory); font-family:"Noto Serif SC",serif; }
+    button,input,textarea { font:inherit; }
+    .hero { min-height:100dvh; display:grid; place-items:center; position:relative; color:#fff; overflow:hidden; background:#7c6558; }
+    .hero::before { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(35,24,20,.42),rgba(35,24,20,.78)),url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85") center/cover; transform:scale(1.04); }
+    .hero-card { position:relative; z:1; width:min(86%,430px); text-align:center; padding:38px 20px; border:1px solid rgba(232,213,181,.55); border-radius:18px; background:rgba(30,20,18,.18); backdrop-filter:blur(3px); }
+    .eyebrow { font:italic 12px "Cormorant Garamond",serif; letter-spacing:.25em; color:#e8d5b5; }
+    h1,h2,h3,p { margin:0; }
+    h1 { margin:18px 0; font-size:26px; letter-spacing:.28em; }
+    .names { margin:18px 0; padding:18px 0; border-block:1px solid rgba(232,213,181,.35); font-family:"Ma Shan Zheng","Noto Serif SC",serif; font-size:42px; letter-spacing:.12em; }
+    .hero-date { color:#e8d5b5; font-size:15px; letter-spacing:.12em; line-height:1.9; }
+    .hero-address { margin-top:8px; font-size:12px; opacity:.88; line-height:1.8; }
+    main { max-width:760px; margin:auto; padding:64px 18px 30px; }
+    section { scroll-margin-top:20px; margin-bottom:64px; }
+    .section-head { text-align:center; margin-bottom:24px; }
+    .section-head .eyebrow { color:var(--gold); }
+    .section-head h2 { margin:8px 0 10px; font-size:22px; letter-spacing:.18em; }
+    .rule { width:48px; height:1px; margin:10px auto; background:rgba(197,160,89,.65); }
+    .card { background:#fffdf9; border:1px solid rgba(197,160,89,.35); border-radius:16px; box-shadow:0 12px 36px rgba(197,160,89,.12); }
+    .countdown-card { padding:28px 14px; text-align:center; }
+    .quote { margin:12px 0 24px; color:#7d6e68; font-size:13px; }
+    .countdown { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+    .count { min-height:82px; display:grid; place-content:center; border:1px solid rgba(197,160,89,.3); border-radius:12px; background:#f4efe6; }
+    .count strong { color:#9e7b36; font:600 30px "Cormorant Garamond",serif; }
+    .count span { margin-top:4px; font-size:10px; color:#7d6e68; }
+    .story { position:relative; display:grid; gap:22px; }
+    .story::before { content:""; position:absolute; left:50%; top:0; bottom:0; width:1px; background:linear-gradient(transparent,var(--gold),transparent); }
+    .story-item { width:45%; position:relative; }
+    .story-item:nth-child(even) { margin-left:auto; }
+    .story-card { padding:16px 14px; background:#fffdf9; border:1px solid rgba(197,160,89,.28); border-radius:14px; }
+    .story-card small { display:inline-block; margin-bottom:6px; color:#9e7b36; }
+    .story-card h3 { font-size:15px; }
+    .story-card p { margin-top:7px; color:#7d6e68; font-size:12px; line-height:1.8; }
+    .gallery { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+    .gallery img { width:100%; aspect-ratio:3/4; display:block; object-fit:cover; border-radius:12px; cursor:pointer; }
+    .details { padding:28px 16px; text-align:center; }
+    .detail-date { color:#9e7b36; font-size:18px; font-weight:600; }
+    .timeline-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:22px 0; }
+    .timebox { padding:14px 4px; background:#f4efe6; border:1px solid rgba(197,160,89,.25); border-radius:12px; }
+    .timebox b { display:block; margin-top:5px; font:600 20px "Cormorant Garamond",serif; }
+    .address { padding-top:18px; border-top:1px solid rgba(197,160,89,.2); }
+    .address h3 { margin:8px 0 6px; }
+    .address p { color:#7d6e68; font-size:13px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:42px; margin-top:18px; padding:10px 22px; border:1px solid var(--gold); border-radius:999px; background:#fffdf9; color:#9e7b36; text-decoration:none; cursor:pointer; }
+    .schedule { padding:24px 22px 24px 30px; }
+    .schedule-item { position:relative; padding:0 0 22px 18px; border-left:1px solid rgba(197,160,89,.45); }
+    .schedule-item:last-child { padding-bottom:0; }
+    .schedule-item::before { content:""; position:absolute; left:-5px; top:3px; width:9px; height:9px; border-radius:50%; background:#faf7f2; border:2px solid var(--gold); }
+    .schedule-title { display:flex; justify-content:space-between; gap:12px; }
+    .schedule-title h3 { font-size:14px; }
+    .schedule-title time { color:#9e7b36; font-size:13px; }
+    .schedule-item p { margin-top:6px; color:#7d6e68; font-size:12px; line-height:1.7; }
+    form { padding:24px 16px; }
+    label { display:block; margin-bottom:6px; font-size:12px; }
+    input,textarea { width:100%; border:1px solid rgba(197,160,89,.35); border-radius:11px; background:#faf7f2; color:var(--ink); outline:none; }
+    input { height:44px; padding:0 12px; }
+    textarea { min-height:84px; resize:vertical; padding:10px 12px; }
+    .field { margin-bottom:14px; }
+    .submit { width:100%; margin:4px 0 0; height:46px; border:0; border-radius:999px; background:var(--gold); color:#fff; letter-spacing:.15em; cursor:pointer; }
+    .traffic { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+    .traffic-card { padding:18px 12px; text-align:center; }
+    .traffic-card h3 { margin-bottom:8px; font-size:14px; }
+    .traffic-card p { color:#7d6e68; font-size:12px; line-height:1.8; }
+    .wishes-form { display:grid; grid-template-columns:110px 1fr auto; gap:8px; margin-bottom:14px; padding:12px; }
+    .wishes-form input { height:40px; }
+    .wishes-form .btn { height:40px; min-height:40px; margin:0; padding:8px 14px; }
+    .wishes { display:grid; gap:10px; }
+    .wish { padding:14px; background:#fffdf9; border:1px solid rgba(197,160,89,.25); border-radius:12px; }
+    .wish-head { display:flex; justify-content:space-between; gap:8px; font-size:12px; }
+    .wish p { margin-top:7px; padding-left:34px; color:#7d6e68; font-size:12px; line-height:1.8; }
+    .ending { padding:38px 18px; text-align:center; }
+    .ending h2 { font-family:"Ma Shan Zheng","Noto Serif SC",serif; font-size:34px; margin:12px 0; }
+    .ending p { color:#7d6e68; font-size:13px; line-height:1.9; }
+    .toast { position:fixed; z:20; left:50%; top:18px; transform:translate(-50%, -20px); max-width:90%; padding:10px 16px; border:1px solid var(--gold); border-radius:999px; background:#fffdf9; color:var(--ink); box-shadow:0 8px 24px rgba(74,63,59,.12); font-size:12px; opacity:0; transition:.25s; }
+    .toast.show { opacity:1; transform:translate(-50%,0); }
+    .lightbox { position:fixed; z:30; inset:0; display:none; place-items:center; background:rgba(0,0,0,.92); padding:20px; }
+    .lightbox.open { display:grid; }
+    .lightbox img { max-width:min(92vw,720px); max-height:82vh; border-radius:10px; }
+    .lightbox button { position:absolute; top:18px; right:18px; width:40px; height:40px; border:0; border-radius:50%; background:rgba(255,255,255,.15); color:#fff; font-size:24px; }
+    @media (max-width:560px) {
+      main { padding-inline:14px; }
+      .names { font-size:36px; }
+      .gallery { gap:7px; }
+      .traffic { grid-template-columns:1fr; }
+      .wishes-form { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-card">
+      <div class="eyebrow">SAVE THE DATE · WEDDING INVITATION</div>
+      <h1>我们结婚啦</h1>
+      <div class="names">黄洁 <span style="color:#e8d5b5;font-size:.7em">&amp;</span> 孙君君</div>
+      <div class="hero-date">2027年1月23日 · 星期六 中午12:00</div>
+      <div class="hero-address">江苏省南通市如皋市江安镇新江安大酒店</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="countdown">
+      <div class="section-head">
+        <div class="eyebrow">COUNTDOWN TO FOREVER</div>
+        <h2>幸福倒计时</h2><div class="rule"></div>
+      </div>
+      <div class="card countdown-card">
+        <p class="quote">“以爱之名，共赴白首；余生漫漫，皆是你。”</p>
+        <div class="countdown">
+          <div class="count"><strong id="days">000</strong><span>天</span></div>
+          <div class="count"><strong id="hours">00</strong><span>时</span></div>
+          <div class="count"><strong id="mins">00</strong><span>分</span></div>
+          <div class="count"><strong id="secs">00</strong><span>秒</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="section-head">
+        <div class="eyebrow">OUR LOVE STORY</div>
+        <h2>我们的故事</h2><div class="rule"></div>
+      </div>
+      <div class="story">
+        <article class="story-item"><div class="story-card"><small>2021 冬</small><h3>初次相遇</h3><p>寒冬里的温暖邂逅，一眼心动，便成了往后岁月的念念不忘。</p></div></article>
+        <article class="story-item"><div class="story-card"><small>2025 春</small><h3>订婚仪式</h3><p>春风十里，两家欢喜。许下相守一生的郑重承诺。</p></div></article>
+        <article class="story-item"><div class="story-card"><small>2026 夏</small><h3>持证上岗</h3><p>盛夏光年，一纸红本。从此合法相爱，风雨同舟。</p></div></article>
+        <article class="story-item"><div class="story-card"><small>2027 春</small><h3>步入婚姻</h3><p>佳期如许，盛装相见。诚邀挚爱亲朋共同见证最璀璨的时刻。</p></div></article>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="section-head">
+        <div class="eyebrow">SWEET MOMENTS</div>
+        <h2>婚纱相册</h2><div class="rule"></div>
+        <p style="color:#7d6e68;font-size:12px">点击照片可全屏欣赏</p>
+      </div>
+      <div class="gallery" id="gallery-grid"></div>
+    </section>
+
+    <section id="details">
+      <div class="section-head">
+        <div class="eyebrow">WEDDING DETAILS</div>
+        <h2>婚礼信息</h2><div class="rule"></div>
+      </div>
+      <div class="card details">
+        <div class="detail-date">2027年1月23日 · 星期六</div>
+        <p style="margin-top:6px;color:#7d6e68;font-size:12px">农历丙午年腊月十六</p>
+        <div class="timeline-grid">
+          <div class="timebox"><small>迎宾签到</small><b>11:00</b></div>
+          <div class="timebox" style="border-color:#d8a7a7"><small>婚礼仪式</small><b>12:00</b></div>
+          <div class="timebox"><small>喜宴开席</small><b>12:18</b></div>
+        </div>
+        <div class="address">
+          <h3>新江安大酒店</h3>
+          <p>江苏省南通市如皋市江安镇新江安大酒店</p>
+          <a class="btn" id="nav-link" href="#" target="_blank" rel="noopener">一键导航前往</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <div class="section-head">
+        <div class="eyebrow">WEDDING SCHEDULE</div>
+        <h2>婚礼流程</h2><div class="rule"></div>
+      </div>
+      <div class="card schedule">
+        <div class="schedule-item"><div class="schedule-title"><h3>嘉宾签到 &amp; 合影留念</h3><time>10:58</time></div><p>迎宾区签到领取伴手礼，与新人拍摄纪念合影。</p></div>
+        <div class="schedule-item"><div class="schedule-title"><h3>迎宾序曲 &amp; 甜品品鉴</h3><time>11:38</time></div><p>优雅弦乐响起，享用精致茶歇甜点。</p></div>
+        <div class="schedule-item"><div class="schedule-title"><h3>婚礼盛典 &amp; 交换誓言</h3><time>12:00</time></div><p>鲜花与掌声见证新人携手步入殿堂。</p></div>
+        <div class="schedule-item"><div class="schedule-title"><h3>喜宴开席 &amp; 整席敬酒</h3><time>12:28</time></div><p>美酒佳肴齐聚一堂，新人逐席敬酒致谢。</p></div>
+        <div class="schedule-item"><div class="schedule-title"><h3>幸福定格 &amp; 甜蜜送客</h3><time>13:30</time></div><p>礼成欢送，愿喜悦与甜蜜伴随每一位贵宾。</p></div>
+      </div>
+    </section>
+
+    <section id="rsvp">
+      <div class="section-head">
+        <div class="eyebrow">R.S.V.P</div>
+        <h2>出席回执</h2><div class="rule"></div>
+      </div>
+      <div class="card">
+        <form id="rsvp-form">
+          <div class="field"><label for="guest-name">宾客姓名 *</label><input id="guest-name" required placeholder="请输入您的姓名"></div>
+          <div class="field"><label for="guest-phone">联系电话 *</label><input id="guest-phone" required maxlength="11" inputmode="tel" placeholder="请输入11位手机号码"></div>
+          <div class="field"><label for="guest-count">出席人数</label><input id="guest-count" placeholder="例如：2人出席（携伴）"></div>
+          <div class="field"><label for="guest-wish">给新人的祝福语</label><textarea id="guest-wish" placeholder="写下您的新婚祝福..."></textarea></div>
+          <button class="submit" type="submit">提交出席回执</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="traffic">
+      <div class="section-head">
+        <div class="eyebrow">TRAVEL GUIDE</div>
+        <h2>交通指引</h2><div class="rule"></div>
+      </div>
+      <div class="traffic">
+        <div class="card traffic-card"><h3>自驾导航</h3><p>导航搜索“新江安大酒店”，经沈海高速如皋出口或通如线前往江安镇中心。</p></div>
+        <div class="card traffic-card"><h3>高铁 / 公交</h3><p>乘至如皋站或如皋南站，换乘城乡公交或打车约25–35分钟可达。</p></div>
+        <div class="card traffic-card"><h3>停车泊位</h3><p>酒店门前及地下设大型免费停车场，车位充足，到店报新人姓名即可。</p></div>
+      </div>
+    </section>
+
+    <section id="wishes">
+      <div class="section-head">
+        <div class="eyebrow">WARM WISHES</div>
+        <h2>亲友祝福墙</h2><div class="rule"></div>
+      </div>
+      <div class="card wishes-form">
+        <input id="wish-name" placeholder="您的昵称">
+        <input id="wish-message" placeholder="发送一句甜蜜祝福">
+        <button class="btn" id="wish-send" type="button">送上祝福</button>
+      </div>
+      <div class="wishes" id="wishes-list"></div>
+    </section>
+
+    <section id="ending">
+      <div class="card ending">
+        <div class="eyebrow" style="color:#c5a059">WE LOOK FORWARD TO YOUR PRESENCE</div>
+        <h2>期待您的到来</h2>
+        <div class="rule"></div>
+        <p>感谢您跨越山海与时间，前来见证我们人生中最重要的时刻。您的到来，让这场婚礼更加圆满。</p>
+        <p style="margin-top:16px"><b style="color:#9e7b36">黄洁 &amp; 孙君君</b><br>2027年1月23日 星期六 中午12:00</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <div class="lightbox" id="lightbox"><button id="lightbox-close" aria-label="关闭">&times;</button><img id="lightbox-img" alt="婚纱照"></div>
+
+  <script>
+    const target = new Date("2027-01-23T12:00:00+08:00").getTime();
+    function countdown() {
+      const diff = target - Date.now();
+      if (diff <= 0) {
+        document.querySelector(".countdown").innerHTML = "<div class='count' style='grid-column:1/-1'><strong style='font-size:18px'>我们已步入幸福婚姻殿堂</strong></div>";
+        return;
+      }
+      const d=Math.floor(diff/86400000), h=Math.floor(diff%86400000/3600000), m=Math.floor(diff%3600000/60000), s=Math.floor(diff%60000/1000);
+      document.getElementById("days").textContent=String(d).padStart(3,"0");
+      document.getElementById("hours").textContent=String(h).padStart(2,"0");
+      document.getElementById("mins").textContent=String(m).padStart(2,"0");
+      document.getElementById("secs").textContent=String(s).padStart(2,"0");
+    }
+    setInterval(countdown,1000); countdown();
+
+    const photos=[
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=85"
+    ];
+    const gallery=document.getElementById("gallery-grid");
+    photos.forEach(src=>{ const img=document.createElement("img"); img.src=src; img.loading="lazy"; img.alt="婚纱照"; img.onclick=()=>{document.getElementById("lightbox-img").src=src;document.getElementById("lightbox").classList.add("open")}; gallery.appendChild(img); });
+    document.getElementById("lightbox-close").onclick=()=>document.getElementById("lightbox").classList.remove("open");
+    document.getElementById("lightbox").onclick=e=>{if(e.target.id==="lightbox")e.currentTarget.classList.remove("open")};
+
+    const address="江苏省南通市如皋市江安镇新江安大酒店";
+    document.getElementById("nav-link").href="https://uri.amap.com/search?keyword="+encodeURIComponent(address)+"&callnative=1";
+
+    function toast(text){const el=document.getElementById("toast");el.textContent=text;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2200)}
+    document.getElementById("rsvp-form").onsubmit=e=>{
+      e.preventEvent=1;
+      e.preventDefault();
+      const name=document.getElementById("guest-name").value.trim(), phone=document.getElementById("guest-phone").value.trim();
+      if(!name||!/^1[3-9]\d{9}$/.test(phone)){toast("请填写姓名和正确的11位手机号");return;}
+      const wish=document.getElementById("guest-wish").value.trim();
+      if(wish)addWish(name,wish);
+      localStorage.setItem("wedding-rsvp",JSON.stringify({name,phone,count:document.getElementById("guest-count").value,wish}));
+      e.currentTarget.innerHTML="<div style='text-align:center;padding:28px 10px'><h3 style='margin-bottom:10px'>回执提交成功 · 感谢您的赴约</h3><p style='color:#7d6e68;font-size:13px'>期待2027年1月23日与您相见！</p></div>";
+    };
+
+    let wishes=JSON.parse(localStorage.getItem("wedding-wishes")||"[]");
+    const defaults=[
+      {name:"伴郎团 & 伴娘团",message:"从校服到婚纱，见证了黄洁和孙君君一路走来的点点滴滴！新婚快乐，永远幸福！"},
+      {name:"家人亲友",message:"喜结良缘，百年好合！愿你们互敬互爱，携手共创美满小家。"},
+      {name:"大学挚友",message:"终于等到你们的婚礼啦！不见不散，祝新婚快乐！"}
+    ];
+    if(!wishes.length)wishes=defaults;
+    function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]))}
+    function renderWishes(){document.getElementById("wishes-list").innerHTML=wishes.map(w=>`<div class="wish"><div class="wish-head"><b>${escapeHtml(w.name)}</b><small style="color:#a89993">亲友祝福</small></div><p>${escapeHtml(w.message)}</p></div>`).join("")}
+    function addWish(name,message){wishes.unshift({name,message});localStorage.setItem("wedding-wishes",JSON.stringify(wishes));renderWishes()}
+    document.getElementById("wish-send").onclick=()=>{
+      const name=document.getElementById("wish-name").value.trim()||"匿名亲友",message=document.getElementById("wish-message").value.trim();
+      if(!message){toast("请先输入祝福语");return} addWish(name,message);document.getElementById("wish-message").value="";toast("祝福已成功上墙");
+    };
+    renderWishes();
+  </script>
+</body>
+</html>
