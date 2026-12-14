@@ -1,0 +1,2013 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  
+  <!-- ================= 微信分享 & Open Graph 卡片优化 ================= -->
+  <title>我们结婚啦 | 黄洁 & 孙君君的婚礼邀请</title>
+  <meta name="description" content="2027年1月23日，诚邀您见证我们的幸福时刻" />
+  <meta itemprop="name" content="我们结婚啦 | 黄洁 & 孙君君的婚礼邀请" />
+  <meta itemprop="description" content="2027年1月23日，诚邀您见证我们的幸福时刻" />
+  <meta itemprop="image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" />
+  
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="我们结婚啦 | 黄洁 & 孙君君的婚礼邀请" />
+  <meta property="og:description" content="2027年1月23日，诚邀您见证我们的幸福时刻" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="我们结婚啦 | 黄洁 & 孙君君的婚礼邀请" />
+  <meta name="twitter:description" content="2027年1月23日，诚邀您见证我们的幸福时刻" />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- 优雅中英文衬线体与手写/楷体字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            champagne: {
+              light: '#E8D5B5',
+              DEFAULT: '#C5A059',
+              dark: '#9E7B36',
+            },
+            dustyrose: {
+              light: '#F2E2E2',
+              DEFAULT: '#D8A7A7',
+              dark: '#B87D7D',
+            },
+            ivory: {
+              DEFAULT: '#FAF7F2',
+              card: '#FFFDF9',
+              warm: '#F4EFE6',
+            },
+            ink: {
+              DEFAULT: '#4A3F3B',
+              muted: '#7D6E68',
+              light: '#A89993',
+            }
+          },
+          fontFamily: {
+            serif: ['"Noto Serif SC"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            kaiti: ['"KaiTi"', '"STKaiti"', '"BiauKai"', '"Ma Shan Zheng"', '"Noto Serif SC"', 'serif'],
+            display: ['"Cormorant Garamond"', '"Noto Serif SC"', 'serif'],
+          },
+          boxShadow: {
+            'luxury': '0 12px 36px -8px rgba(197, 160, 89, 0.14), 0 4px 14px -4px rgba(74, 63, 59, 0.05)',
+            'gold-glow': '0 0 20px rgba(197, 160, 89, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ================= 全局基础样式与轻奢纹理 ================= */
+    :root {
+      --champagne: #C5A059;
+      --champagne-light: #E8D5B5;
+      --dusty-rose: #D8A7A7;
+      --ivory: #FAF7F2;
+      --ink: #4A3F3B;
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--ivory);
+      color: var(--ink);
+      font-family: "Noto Serif SC", Georgia, serif;
+      overflow-x: hidden;
+      /* 细腻宣纸暗纹质感 */
+      background-image: radial-gradient(rgba(197, 160, 89, 0.08) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    /* 楷体高级光泽排版 */
+    .font-kaiti-luxury {
+      font-family: "KaiTi", "STKaiti", "BiauKai", "Ma Shan Zheng", "Noto Serif SC", serif;
+      letter-spacing: 0.08em;
+    }
+
+    /* 轻奢描边按钮 */
+    .btn-champagne {
+      border: 1px solid #C5A059;
+      background: rgba(255, 253, 249, 0.35);
+      backdrop-filter: blur(6px);
+      color: #9E7B36;
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-champagne:hover, .btn-champagne:active {
+      background: #C5A059;
+      color: #FFFDF9;
+      box-shadow: 0 8px 22px rgba(197, 160, 89, 0.32);
+      transform: translateY(-1px);
+    }
+
+    .btn-champagne-light {
+      border: 1px solid rgba(232, 213, 181, 0.85);
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(8px);
+      color: #FFFDF9;
+      transition: all 0.35s ease;
+    }
+    .btn-champagne-light:hover, .btn-champagne-light:active {
+      background: rgba(197, 160, 89, 0.85);
+      border-color: #C5A059;
+    }
+
+    /* 双线轻奢边框卡片 */
+    .luxury-frame {
+      position: relative;
+      background: #FFFDF9;
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: 16px;
+      box-shadow: 0 12px 36px -8px rgba(197, 160, 89, 0.14), 0 4px 14px -4px rgba(74, 63, 59, 0.04);
+    }
+    .luxury-frame::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(197, 160, 89, 0.22);
+      border-radius: 11px;
+      pointer-events: none;
+    }
+
+    /* ================= 音乐唱片旋转动画 ================= */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .music-spinning {
+      animation: spinSlow 7s linear infinite;
+    }
+
+    /* 向下滚动呼吸指引 */
+    @keyframes floatDown {
+      0%, 100% { transform: translateY(0); opacity: 0.7; }
+      50% { transform: translateY(8px); opacity: 1; }
+    }
+    .animate-float-down {
+      animation: floatDown 2.2s ease-in-out infinite;
+    }
+
+    /* ================= 3D 倒计时翻页动效 ================= */
+    .flip-card {
+      perspective: 600px;
+    }
+    .flip-digit {
+      display: inline-block;
+      transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease;
+      transform-style: preserve-3d;
+    }
+    .flip-digit.flipping {
+      transform: rotateX(-90deg) scale(0.92);
+      opacity: 0.4;
+    }
+
+    /* ================= 滚动渐入动画 (Scroll Reveal) ================= */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-24px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(24px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .reveal-left.is-visible,
+    .reveal-right.is-visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* 隐藏滚动条但保留滚动能力 */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-dustyrose-light selection:text-ink">
+
+  <!-- 微信内置浏览器抓取缩略图隐藏首图（尺寸大于 300x300 且位于 body 最顶部） -->
+  <div style="width:0; height:0; overflow:hidden; position:absolute; top:-9999px; left:-9999px;">
+    <img id="wx-share-thumb" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" width="400" height="400" alt="我们结婚啦" />
+  </div>
+
+  <!-- =====================================================================
+       全局自定义轻提示 Toast（替代 alert）
+  ====================================================================== -->
+  <div id="toast-container" class="fixed top-6 left-1/2 -translate-x-1/2 z-[100] pointer-events-none flex flex-col items-center gap-2 w-[90%] max-w-sm"></div>
+
+  <!-- =====================================================================
+       右侧悬浮圆点导航（10个板块指示器）
+  ====================================================================== -->
+  <nav id="side-dot-nav" aria-label="板块快速导航" class="fixed right-2.5 sm:right-5 top-1/2 -translate-y-1/2 z-40 flex flex-col items-end gap-2.5 py-2 px-1">
+    <!-- 由 JS 动态渲染 10 个圆点 -->
+  </nav>
+
+  <!-- =====================================================================
+       板块 1：封面首屏（100dvh全屏 + 花瓣飘落 + 音乐与管理员控制）
+  ====================================================================== -->
+  <header id="sec-cover" data-title="封面" class="relative w-full min-h-[100dvh] flex flex-col justify-between items-center overflow-hidden text-white select-none">
+    <!-- 背景大图 -->
+    <div class="absolute inset-0 z-0">
+      <img id="cover-bg-img"
+           src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85"
+           onerror="this.src='https://placehold.co/1080x1920/D8A7A7/FFFDF9?text=Wedding+Invitation'"
+           alt="婚礼封面背景"
+           class="w-full h-full object-cover object-center scale-105 transition-transform duration-[12000ms] ease-out" />
+      <!-- 浪漫暖调柔光暗角遮罩 -->
+      <div class="absolute inset-0 bg-gradient-to-b from-[#2B1E1A]/45 via-[#3B2A24]/30 to-[#241814]/75"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_35%,rgba(36,24,20,0.55)_100%)]"></div>
+    </div>
+
+    <!-- 花瓣飘落粒子 Canvas -->
+    <canvas id="petal-canvas" class="absolute inset-0 z-10 pointer-events-none"></canvas>
+
+    <!-- 顶部悬浮控制栏：管理员解锁 + 封面相机上传 + 音乐播放/暂停 -->
+    <div class="relative z-30 w-full max-w-3xl px-4 pt-5 flex justify-between items-center">
+      <!-- 左侧：新人专属管理员模式入口 -->
+      <div class="flex items-center gap-2">
+        <button id="admin-toggle-btn" type="button" title="新人管理员编辑模式"
+                class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs border border-white/35 bg-black/25 backdrop-blur-md text-white/90 hover:border-champagne transition">
+          <svg id="admin-lock-icon" class="w-3.5 h-3.5 text-champagne-light" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
+          </svg>
+          <span id="admin-status-text">新人管理</span>
+        </button>
+
+        <!-- 管理员解锁后显示的封面上传 & 恢复默认按钮 -->
+        <div id="cover-admin-tools" class="hidden items-center gap-1.5">
+          <label for="cover-upload-input" title="更换封面背景图"
+                 class="cursor-pointer flex items-center gap-1 px-2.5 py-1.5 rounded-full text-xs bg-champagne/90 text-white shadow-md hover:bg-champagne-dark transition">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z" />
+            </svg>
+            <span>换封面</span>
+          </label>
+          <input id="cover-upload-input" type="file" accept="image/*" class="hidden" />
+
+          <button id="cover-reset-btn" type="button" title="恢复默认封面"
+                  class="px-2.5 py-1.5 rounded-full text-xs bg-black/40 border border-white/30 text-white/90 hover:bg-black/60 transition">
+            恢复默认
+          </button>
+        </div>
+      </div>
+
+      <!-- 右上角：背景音乐旋转播放/暂停按钮 -->
+      <button id="music-toggle-btn" type="button" aria-label="播放或暂停背景音乐"
+              class="group flex items-center gap-2 pl-3 pr-1.5 py-1.5 rounded-full border border-champagne-light/60 bg-black/30 backdrop-blur-md text-white shadow-lg">
+        <span id="music-label" class="text-[11px] tracking-wider text-champagne-light font-light">婚礼旋律</span>
+        <div id="music-disc" class="w-8 h-8 rounded-full bg-gradient-to-tr from-champagne-dark via-champagne to-champagne-light flex items-center justify-center shadow-inner">
+          <svg id="music-icon-play" class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+          </svg>
+          <svg id="music-icon-pause" class="w-4 h-4 text-white hidden" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+          </svg>
+        </div>
+      </button>
+    </div>
+
+    <!-- 封面中央主视觉框 -->
+    <div class="relative z-20 w-[90%] max-w-md mx-auto my-auto py-10 px-6 text-center rounded-2xl border border-champagne-light/40 bg-black/15 backdrop-blur-[3px]">
+      <!-- 顶部英文装饰 -->
+      <p class="font-display italic tracking-[0.28em] text-xs sm:text-sm text-champagne-light/95 uppercase mb-3">
+        Save The Date · Wedding Invitation
+      </p>
+
+      <!-- 主标题：我们结婚啦 -->
+      <div class="inline-flex items-center gap-3 mb-5">
+        <span class="h-[1px] w-8 bg-gradient-to-r from-transparent to-champagne-light"></span>
+        <h1 class="text-2xl sm:text-3xl font-medium tracking-[0.35em] pl-[0.35em] text-white drop-shadow">
+          我们结婚啦
+        </h1>
+        <span class="h-[1px] w-8 bg-gradient-to-l from-transparent to-champagne-light"></span>
+      </div>
+
+      <!-- 新人姓名（楷体渲染） -->
+      <div class="my-6 py-4 border-y border-champagne-light/30">
+        <div class="font-kaiti-luxury text-4xl sm:text-5xl text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] flex items-center justify-center gap-3 sm:gap-4">
+          <span id="cover-groom">黄洁</span>
+          <span class="font-display italic text-2xl sm:text-3xl text-champagne-light">&amp;</span>
+          <span id="cover-bride">孙君君</span>
+        </div>
+      </div>
+
+      <!-- 婚礼日期与地点 -->
+      <div class="space-y-2 text-sm sm:text-base text-ivory/95 tracking-widest">
+        <p id="cover-date-text" class="font-medium text-champagne-light">
+          2027年1月23日 · 星期六 中午12:00
+        </p>
+        <p class="text-xs text-white/80 tracking-[0.2em]">
+          农历丙午年腊月十六
+        </p>
+        <p id="cover-venue-text" class="text-xs sm:text-sm text-white/90 pt-2 leading-relaxed">
+          江苏省南通市如皋市江安镇新江安大酒店
+        </p>
+      </div>
+    </div>
+
+    <!-- 底部向下滑动提示 -->
+    <a href="#sec-countdown" class="relative z-20 pb-7 flex flex-col items-center gap-1.5 text-champagne-light/90 hover:text-white transition">
+      <span class="text-[11px] tracking-[0.25em] uppercase">向下滑动开启幸福</span>
+      <svg class="w-5 h-5 animate-float-down" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+      </svg>
+    </a>
+  </header>
+
+  <!-- =====================================================================
+       主内容区（第 2 至 第 10 板块）
+  ====================================================================== -->
+  <main class="max-w-2xl mx-auto px-4 sm:px-6 space-y-20 sm:space-y-24 py-16 sm:py-20">
+
+    <!-- ===================================================================
+         板块 2：爱情倒计时（3D 翻转数字 + 已过婚礼兜底显示）
+    ==================================================================== -->
+    <section id="sec-countdown" data-title="倒计时" class="reveal-section scroll-mt-10">
+      <div class="luxury-frame p-6 sm:p-10 text-center">
+        <p class="font-display italic text-xs tracking-[0.25em] text-champagne uppercase">Countdown To Forever</p>
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-[0.2em] text-ink mt-1">幸福倒计时</h2>
+        <div class="w-12 h-[1px] bg-champagne/60 mx-auto my-4"></div>
+        <p class="text-xs sm:text-sm text-ink-muted mb-7 leading-relaxed">
+          “以爱之名，共赴白首；余生漫漫，皆是你。”
+        </p>
+
+        <!-- 倒计时正常进行中容器 -->
+        <div id="countdown-active-box" class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto">
+          <div class="flip-card bg-ivory-warm border border-champagne/30 rounded-xl py-3.5 sm:py-5 px-1 shadow-sm">
+            <div id="cd-days" class="flip-digit font-display text-2xl sm:text-4xl font-semibold text-champagne-dark">000</div>
+            <div class="text-[11px] sm:text-xs text-ink-muted mt-1 tracking-widest">天 / DAYS</div>
+          </div>
+          <div class="flip-card bg-ivory-warm border border-champagne/30 rounded-xl py-3.5 sm:py-5 px-1 shadow-sm">
+            <div id="cd-hours" class="flip-digit font-display text-2xl sm:text-4xl font-semibold text-champagne-dark">00</div>
+            <div class="text-[11px] sm:text-xs text-ink-muted mt-1 tracking-widest">时 / HRS</div>
+          </div>
+          <div class="flip-card bg-ivory-warm border border-champagne/30 rounded-xl py-3.5 sm:py-5 px-1 shadow-sm">
+            <div id="cd-mins" class="flip-digit font-display text-2xl sm:text-4xl font-semibold text-champagne-dark">00</div>
+            <div class="text-[11px] sm:text-xs text-ink-muted mt-1 tracking-widest">分 / MIN</div>
+          </div>
+          <div class="flip-card bg-ivory-warm border border-champagne/30 rounded-xl py-3.5 sm:py-5 px-1 shadow-sm">
+            <div id="cd-secs" class="flip-digit font-display text-2xl sm:text-4xl font-semibold text-dustyrose-dark">00</div>
+            <div class="text-[11px] sm:text-xs text-ink-muted mt-1 tracking-widest">秒 / SEC</div>
+          </div>
+        </div>
+
+        <!-- 婚礼日期已过兜底容器 -->
+        <div id="countdown-passed-box" class="hidden py-6 px-4 rounded-xl bg-ivory-warm border border-champagne/35">
+          <p class="font-kaiti-luxury text-2xl text-champagne-dark mb-2">我们已步入幸福婚姻殿堂</p>
+          <p class="text-xs sm:text-sm text-ink-muted">
+            感谢每一位亲友的见证与祝福 · 我们已携手走过 <span id="married-days-count" class="font-semibold text-champagne-dark">1</span> 天甜蜜时光
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         板块 3：我们的故事（左右交错时间线）
+    ==================================================================== -->
+    <section id="sec-story" data-title="我们的故事" class="reveal-section scroll-mt-10">
+      <div class="text-center mb-10">
+        <p class="font-display italic text-xs tracking-[0.25em] text-champagne uppercase">Our Love Story</p>
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-[0.2em] text-ink mt-1">我们的故事</h2>
+        <div class="w-12 h-[1px] bg-champagne/60 mx-auto my-3"></div>
+        <p class="text-xs sm:text-sm text-ink-muted">从心动到古稀，每一个季节都因你而温柔</p>
+      </div>
+
+      <!-- 左右交错时间线容器 -->
+      <div class="relative py-4">
+        <!-- 中央金色垂直时间轴 -->
+        <div class="absolute left-1/2 top-0 bottom-0 w-[1.5px] -translate-x-1/2 bg-gradient-to-b from-transparent via-champagne to-transparent"></div>
+
+        <div class="space-y-10 sm:space-y-12">
+          <!-- 节点 1（左侧） -->
+          <div class="relative flex items-center justify-between w-full">
+            <div class="reveal-left w-[45%] pr-2 text-right">
+              <div class="bg-ivory-card border border-champagne/30 rounded-2xl p-4 shadow-luxury">
+                <span class="inline-block text-[11px] px-2.5 py-0.5 rounded-full bg-dustyrose-light/60 text-dustyrose-dark font-medium mb-1.5">2021 冬</span>
+                <h3 class="text-base sm:text-lg font-semibold text-ink">初次相遇</h3>
+                <p class="text-xs text-ink-muted mt-1.5 leading-relaxed">
+                  寒冬里的温暖邂逅，一眼心动，便成了往后岁月的念念不忘。
+                </p>
+              </div>
+            </div>
+            <!-- 中心金饰节点 -->
+            <div class="z-10 w-4 h-4 rounded-full bg-ivory border-2 border-champagne flex items-center justify-center shadow-gold-glow">
+              <div class="w-1.5 h-1.5 rounded-full bg-champagne"></div>
+            </div>
+            <div class="w-[45%]"></div>
+          </div>
+
+          <!-- 节点 2（右侧） -->
+          <div class="relative flex items-center justify-between w-full">
+            <div class="w-[45%]"></div>
+            <div class="z-10 w-4 h-4 rounded-full bg-ivory border-2 border-champagne flex items-center justify-center shadow-gold-glow">
+              <div class="w-1.5 h-1.5 rounded-full bg-champagne"></div>
+            </div>
+            <div class="reveal-right w-[45%] pl-2 text-left">
+              <div class="bg-ivory-card border border-champagne/30 rounded-2xl p-4 shadow-luxury">
+                <span class="inline-block text-[11px] px-2.5 py-0.5 rounded-full bg-champagne-light/45 text-champagne-dark font-medium mb-1.5">2025年 春</span>
+                <h3 class="text-base sm:text-lg font-semibold text-ink">订婚仪式</h3>
+                <p class="text-xs text-ink-muted mt-1.5 leading-relaxed">
+                  春风十里，两家欢喜。许下相守一生的郑重承诺，正式成为彼此的未婚夫妻。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 节点 3（左侧） -->
+          <div class="relative flex items-center justify-between w-full">
+            <div class="reveal-left w-[45%] pr-2 text-right">
+              <div class="bg-ivory-card border border-champagne/30 rounded-2xl p-4 shadow-luxury">
+                <span class="inline-block text-[11px] px-2.5 py-0.5 rounded-full bg-dustyrose-light/60 text-dustyrose-dark font-medium mb-1.5">2026 夏</span>
+                <h3 class="text-base sm:text-lg font-semibold text-ink">持证上岗</h3>
+                <p class="text-xs text-ink-muted mt-1.5 leading-relaxed">
+                  盛夏光年，一纸红本。从此合法相爱，风雨同舟，共享人间烟火。
+                </p>
+              </div>
+            </div>
+            <div class="z-10 w-4 h-4 rounded-full bg-ivory border-2 border-champagne flex items-center justify-center shadow-gold-glow">
+              <div class="w-1.5 h-1.5 rounded-full bg-champagne"></div>
+            </div>
+            <div class="w-[45%]"></div>
+          </div>
+
+          <!-- 节点 4（右侧） -->
+          <div class="relative flex items-center justify-between w-full">
+            <div class="w-[45%]"></div>
+            <div class="z-10 w-5 h-5 rounded-full bg-champagne border-2 border-white flex items-center justify-center shadow-gold-glow">
+              <span class="text-[9px] text-white">♥</span>
+            </div>
+            <div class="reveal-right w-[45%] pl-2 text-left">
+              <div class="bg-gradient-to-br from-ivory-card to-ivory-warm border border-champagne/50 rounded-2xl p-4 shadow-luxury">
+                <span class="inline-block text-[11px] px-2.5 py-0.5 rounded-full bg-champagne text-white font-medium mb-1.5">2027 春</span>
+                <h3 class="text-base sm:text-lg font-semibold text-champagne-dark">步入婚姻</h3>
+                <p class="text-xs text-ink-muted mt-1.5 leading-relaxed">
+                  佳期如许，盛装相见。诚邀挚爱亲朋，共同见证我们人生中最璀璨的时刻。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         板块 4：婚纱相册（网格布局 + Lightbox 灯箱 + 管理员多选上传）
+    ==================================================================== -->
+    <section id="sec-gallery" data-title="婚纱相册" class="reveal-section scroll-mt-10">
+      <div class="text-center mb-8">
+        <p class="font-display italic text-xs tracking-[0.25em] text-champagne uppercase">Sweet Moments</p>
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-[0.2em] text-ink mt-1">婚纱相册</h2>
+        <div class="w-12 h-[1px] bg-champagne/60 mx-auto my-3"></div>
+        <p class="text-xs sm:text-sm text-ink-muted">点击照片可全屏欣赏 · 留住爱情最美的模样</p>
+      </div>
+
+      <!-- 管理员专属：批量上传照片控制条（默认隐藏，管理员解锁后显示） -->
+      <div id="gallery-admin-bar" class="hidden mb-5 p-3.5 rounded-xl bg-ivory-card border border-dashed border-champagne flex flex-wrap items-center justify-between gap-3">
+        <div class="text-xs text-ink-muted">
+          <span class="font-semibold text-champagne-dark">管理员相册管理：</span>支持多选批量上传（自动压缩优化）
+        </div>
+        <div class="flex items-center gap-2">
+          <label for="gallery-upload-input" class="cursor-pointer btn-champagne px-3.5 py-1.5 rounded-full text-xs font-medium inline-flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+            </svg>
+            <span>批量上传照片</span>
+          </label>
+          <input id="gallery-upload-input" type="file" accept="image/*" multiple class="hidden" />
+          <button id="gallery-reset-btn" type="button" class="px-3 py-1.5 rounded-full text-xs border border-ink-light/40 text-ink-muted hover:text-ink transition">
+            重置默认
+          </button>
+        </div>
+      </div>
+
+      <!-- 相册网格容器 -->
+      <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
+        <!-- 由 JS 动态渲染照片卡片 -->
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         板块 5：婚礼信息（时间安排 + 详细地址 + 一键导航）
+    ==================================================================== -->
+    <section id="sec-info" data-title="婚礼信息" class="reveal-section scroll-mt-10">
+      <div class="luxury-frame p-6 sm:p-10 text-center">
+        <p class="font-display italic text-xs tracking-[0.25em] text-champagne uppercase">Wedding Details</p>
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-[0.2em] text-ink mt-1">婚礼信息</h2>
+        <div class="w-12 h-[1px] bg-champagne/60 mx-auto my-4"></div>
+
+        <!-- 日期主标 -->
+        <div class="mb-6">
+          <p class="text-lg sm:text-xl font-semibold text-champagne-dark tracking-wider">2027年1月23日 · 星期六</p>
+          <p class="text-xs text-ink-muted mt-1 tracking-widest">农历丙午年腊月十六 · 敬备喜酌</p>
+        </div>
+
+        <!-- 签到 / 仪式 / 婚宴三时段卡片 -->
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-4 my-6">
+          <div class="bg-ivory-warm/80 border border-champagne/25 rounded-xl py-4 px-2">
+            <p class="text-[11px] text-ink-muted tracking-wider">迎宾签到</p>
+            <p class="font-display text-xl sm:text-2xl font-semibold text-ink mt-1">11:00</p>
+            <p class="text-[10px] text-champagne-dark mt-0.5">AM</p>
+          </div>
+          <div class="bg-gradient-to-b from-dustyrose-light/35 to-ivory-warm border border-champagne/45 rounded-xl py-4 px-2 shadow-sm">
+            <p class="text-[11px] text-dustyrose-dark font-medium tracking-wider">婚礼仪式</p>
+            <p class="font-display text-xl sm:text-2xl font-semibold text-champagne-dark mt-1">12:00</p>
+            <p class="text-[10px] text-dustyrose-dark mt-0.5">NOON</p>
+          </div>
+          <div class="bg-ivory-warm/80 border border-champagne/25 rounded-xl py-4 px-2">
+            <p class="text-[11px] text-ink-muted tracking-wider">喜宴开席</p>
+            <p class="font-display text-xl sm:text-2xl font-semibold text-ink mt-1">12:18</p>
+            <p class="text-[10px] text-champagne-dark mt-0.5">PM</p>
+          </div>
+        </div>
+
+        <!-- 婚宴地点与一键导航 -->
+        <div class="mt-6 pt-6 border-t border-champagne/20">
+          <div class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-champagne/10 text-champagne-dark mb-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+            </svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-semibold text-ink">新江安大酒店</h3>
+          <p id="venue-address-text" class="text-xs sm:text-sm text-ink-muted mt-1 leading-relaxed">
+            江苏省南通市如皋市江安镇新江安大酒店
+          </p>
+
+          <div class="mt-6 flex justify-center">
+            <button id="open-nav-sheet-btn" type="button"
+                    class="btn-champagne px-8 py-3 rounded-full text-sm font-medium tracking-widest inline-flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" />
+              </svg>
+              <span>一键导航前往</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         板块 6：婚礼流程（垂直时间轴 5 个节点）
+    ==================================================================== -->
+    <section id="sec-timeline" data-title="婚礼流程" class="reveal-section scroll-mt-10">
+      <div class="text-center mb-10">
+        <p class="font-display italic text-xs tracking-[0.25em] text-champagne uppercase">Wedding Schedule</p>
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-[0.2em] text-ink mt-1">婚礼流程</h2>
+        <div class="w-12 h-[1px] bg-champagne/60 mx-auto my-3"></div>
+        <p class="text-xs sm:text-sm text-ink-muted">每一个重要时刻，都期待与您共享</p>
+      </div>
+
+      <div class="luxury-frame p-6 sm:p-9">
+        <div class="relative pl-7 sm:pl-9 border-l border-champagne/45 space-y-7">
+          <!-- 节点 1 -->
+          <div class="relative">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-1 w-3.5 h-3.5 rounded-full bg-ivory border-2 border-champagne"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-semibold text-ink">嘉宾签到 &amp; 合影留念</h3>
+              <span class="font-display text-sm font-semibold text-champagne-dark">10:58</span>
+            </div>
+            <p class="text-xs text-ink-muted mt-1">迎宾区签到领取伴手礼，与新人拍摄专属纪念合影。</p>
+          </div>
+
+          <!-- 节点 2 -->
+          <div class="relative">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-1 w-3.5 h-3.5 rounded-full bg-ivory border-2 border-champagne"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-semibold text-ink">迎宾序曲 &amp; 甜品品鉴</h3>
+              <span class="font-display text-sm font-semibold text-champagne-dark">11:38</span>
+            </div>
+            <p class="text-xs text-ink-muted mt-1">优雅弦乐响起，享用精致茶歇甜点，静候浪漫启幕。</p>
+          </div>
+
+          <!-- 节点 3 -->
+          <div class="relative">
+            <span class="absolute -left-[34px] sm:-left-[42px] top-1 w-4 h-4 rounded-full bg-champagne border-2 border-white shadow-gold-glow"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-semibold text-champagne-dark">婚礼盛典 &amp; 交换誓言</h3>
+              <span class="font-display text-sm font-semibold text-champagne-dark">12:00</span>
+            </div>
+            <p class="text-xs text-ink-muted mt-1">鲜花与掌声见证下，新人携手步入殿堂，许下相伴一生的诺言。</p>
+          </div>
+
+          <!-- 节点 4 -->
+          <div class="relative">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-1 w-3.5 h-3.5 rounded-full bg-ivory border-2 border-champagne"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-semibold text-ink">喜宴开席 &amp; 敬酒致谢</h3>
+              <span class="font-display text-sm font-semibold text-champagne-dark">12:28</span>
+            </div>
+            <p class="text-xs text-ink-muted mt-1">美酒佳肴齐聚一堂，新人逐席敬酒，感恩亲友一路厚爱。</p>
+          </div>
+
+          <!-- 节点 5 -->
+          <div class="relative">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-1 w-3.5 h-3.5 rounded-full bg-ivory border-2 border-dustyrose-dark"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-base font-semibold text-ink">幸福定格 &amp; 甜蜜送客</h3>
+              <span class="font-display text-sm font-semibold text-champagne-dark">13:30</span>
+            </div>
+            <p class="text-xs text-ink-muted mt-1">礼成欢送，愿这份喜悦与甜蜜伴随每一位贵宾平安顺遂。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         板块 7：出席回执（RSVP 表单 + 提交成功态 + 同步祝福墙）
+    ==================================================================== -->
+    <section id="sec-rsvp" data-title="出席回执" class="reveal-section scroll-mt-10">
+      <div class="luxury-frame p-6 sm:p-10">
+        <div class="text-center mb-7">
+          <p class="font-display italic text-xs tracking-[0.25em] text-champagne uppercase">R.S.V.P</p>
+          <h2 class="text-xl sm:text-2xl font-semibold tracking-[0.2em] text-ink mt-1">出席回执</h2>
+          <div class="w-12 h-[1px] bg-champagne/60 mx-auto my-3"></div>
+          <p class="text-xs sm:text-sm text-ink-muted">敬请提前告知您的出席安排，以便我们为您妥善预留席位</p>
+        </div>
+
+        <!-- 表单视图 -->
+        <form id="rsvp-form" novalidate class="space-y-4">
+          <div>
+            <label for="rsvp-name" class="block text-xs font-medium text-ink mb-1.5">
+              宾客姓名 <span class="text-dustyrose-dark">*</span>
+            </label>
+            <input id="rsvp-name" type="text" placeholder="请输入您的姓名" required
+                   class="w-full px-4 py-3 rounded-xl bg-ivory border border-champagne/35 text-sm text-ink placeholder:text-ink-light focus:outline-none focus:border-champagne transition" />
+            <p id="err-name" class="hidden text-[11px] text-red-500 mt-1">请填写您的姓名</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="rsvp-guests" class="block text-xs font-medium text-ink mb-1.5">
+                出席人数 <span class="text-dustyrose-dark">*</span>
+              </label>
+              <select id="rsvp-guests"
+                      class="w-full px-4 py-3 rounded-xl bg-ivory border border-champagne/35 text-sm text-ink focus:outline-none focus:border-champagne transition">
+                <option value="1人出席">1 人出席</option>
+                <option value="2人出席（携伴）" selected>2 人出席（携伴）</option>
+                <option value="3人出席（家庭）">3 人出席（家庭）</option>
+                <option value="4人及以上出席">4 人及以上出席</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="rsvp-phone" class="block text-xs font-medium text-ink mb-1.5">
+                联系电话 <span class="text-dustyrose-dark">*</span>
+              </label>
+              <input id="rsvp-phone" type="tel" maxlength="11" placeholder="请输入11位手机号码" required
+                     class="w-full px-4 py-3 rounded-xl bg-ivory border border-champagne/35 text-sm text-ink placeholder:text-ink-light focus:outline-none focus:border-champagne transition" />
+              <p id="err-phone" class="hidden text-[11px] text-red-500 mt-1">请输入正确的 11 位手机号码</p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <label for="rsvp-wish" class="block text-xs font-medium text-ink">
+                给新人的祝福语 <span class="text-ink-light font-normal">（将同步展示在祝福墙）</span>
+              </label>
+            </div>
+            <textarea id="rsvp-wish" rows="3" placeholder="写下对黄洁 & 孙君君的新婚祝福..."
+                      class="w-full px-4 py-3 rounded-xl bg-ivory border border-champagne/35 text-sm text-ink placeholder:text-ink-light focus:outline-none focus:border-champagne transition resize-none"></textarea>
+
+            <!-- 快捷祝福填充标签 -->
+            <div class="flex flex-wrap gap-1.5 mt-2">
+              <button type="button" data-quick-wish="新婚快乐，永结同心，百年好合！"
+                      class="quick-wish-chip text-[11px] px-2.5 py-1 rounded-full bg-ivory-warm border border-champagne/25 text-ink-muted hover:border-champagne hover:text-champagne-dark transition">
+                + 百年好合
+              </button>
+              <button type="button" data-quick-wish="愿你们相爱一生，三餐四季，温柔有趣！"
+                      class="quick-wish-chip text-[11px] px-2.5 py-1 rounded-full bg-ivory-warm border border-champagne/25 text-ink-muted hover:border-champagne hover:text-champagne-dark transition">
+                + 三餐四季
+              </button>
+              <button type="button" data-quick-wish="佳偶天成，喜结良缘，准时赴宴见证幸福！"
+                      class="quick-wish-chip text-[11px] px-2.5 py-1 rounded-full bg-ivory-warm border border-champagne/25 text-ink-muted hover:border-champagne hover:text-champagne-dark transition">
+                + 准时赴宴
+              </button>
+            </div>
+          </div>
+
+          <div class="pt-3 text-center">
+            <button type="submit"
+                    class="btn-champagne w-full sm:w-auto sm:min-w-[220px] px-8 py-3.5 rounded-full text-sm font-medium tracking-[0.2em]">
+              提交出席回执
+            </button>
+          </div>
+        </form>
+
+        <!-- 提交成功状态卡片 -->
+        <div id="rsvp-success-card" class="hidden text-center py-6 px-4 rounded-2xl bg-ivory-warm/80 border border-champagne/40 space-y-3">
+          <div class="w-12 h-12 rounded-full bg-champagne/15 text-champagne-dark flex items-center justify-center mx-auto">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-ink">回执提交成功 · 感谢您的赴约</h3>
+          <p id="rsvp-summary-text" class="text-xs sm:text-sm text-ink-muted leading-relaxed"></p>
+          <p class="text-xs text-champagne-dark">您的祝福已同步上墙，期待 2027年1月23日 与您相见！</p>
+          <div class="pt-2">
+            <button id="rsvp-edit-again-btn" type="button"
+                    class="text-xs underline text-ink-muted hover:text-champagne-dark transition">
+              修改回执信息
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         板块 8：交通指引（自驾 / 公共交通 / 停车 三栏信息卡片）
+    ==================================================================== -->
+    <section id="sec-traffic" data-title="交通指引" class="reveal-section scroll-mt-10">
+      <div class="text-center mb-8">
+        <p class="font-display italic text-xs tracking-[0.25em] text-champagne uppercase">Travel Guide</p>
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-[0.2em] text-ink mt-1">交通指引</h2>
+        <div class="w-12 h-[1px] bg-champagne/60 mx-auto my-3"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <!-- 自驾路线 -->
+        <div class="bg-ivory-card border border-champagne/30 rounded-2xl p-5 shadow-luxury text-center flex flex-col items-center">
+          <div class="w-10 h-10 rounded-full bg-champagne/12 text-champagne-dark flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-ink mb-2">自驾导航</h3>
+          <p class="text-xs text-ink-muted leading-relaxed">
+            导航搜索<span class="text-ink font-medium">“新江安大酒店”</span>，经沈海高速如皋出口或通如线前往江安镇中心即达。
+          </p>
+        </div>
+
+        <!-- 公共交通 / 高铁 -->
+        <div class="bg-ivory-card border border-champagne/30 rounded-2xl p-5 shadow-luxury text-center flex flex-col items-center">
+          <div class="w-10 h-10 rounded-full bg-dustyrose-light/50 text-dustyrose-dark flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75L6 21m9.75-2.25L18 21M6.75 4.5h10.5A2.25 2.25 0 0119.5 6.75v8.25a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 15V6.75A2.25 2.25 0 016.75 4.5zM4.5 11.25h15M8.25 14.25h.008v.008H8.25v-.008zm7.5 0h.008v.008h-.008v-.008z" />
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-ink mb-2">高铁 / 公交</h3>
+          <p class="text-xs text-ink-muted leading-relaxed">
+            乘坐高铁至<span class="text-ink font-medium">“如皋站”</span>或<span class="text-ink font-medium">“如皋南站”</span>，出站后换乘城乡公交或打车约 25-35 分钟可达。
+          </p>
+        </div>
+
+        <!-- 停车指南 -->
+        <div class="bg-ivory-card border border-champagne/30 rounded-2xl p-5 shadow-luxury text-center flex flex-col items-center">
+          <div class="w-10 h-10 rounded-full bg-champagne/12 text-champagne-dark flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-ink mb-2">停车泊位</h3>
+          <p class="text-xs text-ink-muted leading-relaxed">
+            酒店门前及地下设有<span class="text-ink font-medium">大型免费专属停车场</span>，车位充足，到店报新人姓名即可免费停放。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         板块 9：祝福墙（展示默认祝福 + 自动追加用户提交的新祝福）
+    ==================================================================== -->
+    <section id="sec-wishes" data-title="祝福墙" class="reveal-section scroll-mt-10">
+      <div class="text-center mb-8">
+        <p class="font-display italic text-xs tracking-[0.25em] text-champagne uppercase">Warm Wishes</p>
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-[0.2em] text-ink mt-1">亲友祝福墙</h2>
+        <div class="w-12 h-[1px] bg-champagne/60 mx-auto my-3"></div>
+        <p class="text-xs sm:text-sm text-ink-muted">每一句真挚祝福，都是我们珍藏一生的礼物</p>
+      </div>
+
+      <!-- 快捷发送祝福小输入框 -->
+      <div class="bg-ivory-card border border-champagne/30 rounded-2xl p-4 mb-5 shadow-sm flex flex-col sm:flex-row gap-2.5">
+        <input id="wall-sender-input" type="text" placeholder="您的昵称"
+               class="sm:w-1/3 px-3.5 py-2.5 rounded-xl bg-ivory border border-champagne/30 text-xs text-ink focus:outline-none focus:border-champagne" />
+        <div class="flex-1 flex gap-2">
+          <input id="wall-msg-input" type="text" placeholder="发送一句甜蜜祝福上墙..."
+                 class="flex-1 px-3.5 py-2.5 rounded-xl bg-ivory border border-champagne/30 text-xs text-ink focus:outline-none focus:border-champagne" />
+          <button id="wall-send-btn" type="button"
+                  class="btn-champagne px-4 py-2 rounded-xl text-xs font-medium whitespace-nowrap">
+            送上祝福
+          </button>
+        </div>
+      </div>
+
+      <!-- 祝福列表容器 -->
+      <div id="wishes-list" class="space-y-3 max-h-[420px] overflow-y-auto pr-1">
+        <!-- 由 JS 动态渲染 -->
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         板块 10：结束页（感谢语 + 日期地点重申 + 分享给好友 + 回到顶部）
+    ==================================================================== -->
+    <footer id="sec-ending" data-title="结束页" class="reveal-section scroll-mt-10 pt-4 pb-8">
+      <div class="luxury-frame p-8 sm:p-12 text-center bg-gradient-to-b from-ivory-card to-ivory-warm">
+        <p class="font-display italic text-xs tracking-[0.3em] text-champagne uppercase mb-2">
+          We Look Forward To Your Presence
+        </p>
+        <h2 class="font-kaiti-luxury text-3xl sm:text-4xl text-ink my-3">
+          期待您的到来
+        </h2>
+        <div class="w-16 h-[1px] bg-gradient-to-r from-transparent via-champagne to-transparent mx-auto my-5"></div>
+
+        <p class="text-xs sm:text-sm text-ink-muted max-w-md mx-auto leading-loose">
+          感谢您跨越山海与时间，前来见证我们人生中最重要的时刻。您的到来，让这场婚礼更加圆满。
+        </p>
+
+        <!-- 再次展示新人姓名与时间地点 -->
+        <div class="my-7 py-5 px-4 rounded-xl bg-ivory/90 border border-champagne/25 space-y-1.5">
+          <p class="font-kaiti-luxury text-2xl text-champagne-dark">黄洁 &amp; 孙君君</p>
+          <p class="text-xs sm:text-sm font-medium text-ink">2027年1月23日 星期六 中午 12:00</p>
+          <p class="text-xs text-ink-muted">江苏省南通市如皋市江安镇新江安大酒店</p>
+        </div>
+
+        <!-- 底部双按钮：分享给好友 + 回到顶部 -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
+          <button id="share-friend-btn" type="button"
+                  class="btn-champagne w-full sm:w-auto px-7 py-3 rounded-full text-sm font-medium tracking-widest inline-flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />
+            </svg>
+            <span>分享给好友</span>
+          </button>
+
+          <button id="back-to-top-btn" type="button"
+                  class="w-full sm:w-auto px-7 py-3 rounded-full text-sm tracking-widest border border-ink-light/45 text-ink-muted hover:border-champagne hover:text-champagne-dark transition inline-flex items-center justify-center gap-1.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+            </svg>
+            <span>回到顶部</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       弹窗 1：婚纱相册全屏 Lightbox 灯箱预览
+  ====================================================================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-black/92 backdrop-blur-md flex flex-col justify-between items-center p-4 select-none">
+    <div class="w-full max-w-3xl flex justify-between items-center text-white/90 pt-2">
+      <span id="lightbox-counter" class="font-display text-sm tracking-widest">1 / 6</span>
+      <button id="lightbox-close-btn" type="button" class="p-2 rounded-full bg-white/10 hover:bg-white/25 transition" aria-label="关闭预览">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="lightbox-touch-area" class="relative w-full max-w-3xl flex-1 flex items-center justify-center my-3 overflow-hidden">
+      <button id="lightbox-prev-btn" type="button" aria-label="上一张"
+              class="absolute left-1 sm:left-3 z-10 p-2.5 rounded-full bg-black/45 border border-white/20 text-white hover:bg-champagne transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+        </svg>
+      </button>
+
+      <img id="lightbox-img" src="" alt="婚纱照大图预览" class="max-h-[76dvh] max-w-full object-contain rounded-lg shadow-2xl transition-opacity duration-300" />
+
+      <button id="lightbox-next-btn" type="button" aria-label="下一张"
+              class="absolute right-1 sm:right-3 z-10 p-2.5 rounded-full bg-black/45 border border-white/20 text-white hover:bg-champagne transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+        </svg>
+      </button>
+    </div>
+
+    <p id="lightbox-caption" class="text-xs text-champagne-light tracking-widest pb-3">左右滑动或点击箭头切换</p>
+  </div>
+
+  <!-- =====================================================================
+       弹窗 2：一键导航底部抽屉（高德 / 百度 / 系统地图 / 复制地址）
+  ====================================================================== -->
+  <div id="nav-sheet-modal" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-4">
+    <div class="w-full max-w-md bg-ivory-card border border-champagne/40 rounded-2xl p-6 shadow-2xl space-y-3">
+      <div class="text-center pb-2 border-b border-champagne/20">
+        <h3 class="text-base font-semibold text-ink">选择地图导航方式</h3>
+        <p class="text-xs text-ink-muted mt-1">目的地：江苏省南通市如皋市江安镇新江安大酒店</p>
+      </div>
+
+      <a id="nav-amap-link" href="#" target="_blank" rel="noopener"
+         class="block w-full py-3 rounded-xl text-center text-sm font-medium bg-ivory-warm hover:bg-champagne hover:text-white text-ink border border-champagne/30 transition">
+        高德地图导航
+      </a>
+      <a id="nav-baidu-link" href="#" target="_blank" rel="noopener"
+         class="block w-full py-3 rounded-xl text-center text-sm font-medium bg-ivory-warm hover:bg-champagne hover:text-white text-ink border border-champagne/30 transition">
+        百度地图导航
+      </a>
+      <a id="nav-apple-link" href="#" target="_blank" rel="noopener"
+         class="block w-full py-3 rounded-xl text-center text-sm font-medium bg-ivory-warm hover:bg-champagne hover:text-white text-ink border border-champagne/30 transition">
+        系统默认地图 / Apple 地图
+      </a>
+      <button id="copy-address-btn" type="button"
+              class="w-full py-3 rounded-xl text-center text-sm font-medium text-champagne-dark border border-dashed border-champagne hover:bg-champagne/10 transition">
+        复制精确酒店地址
+      </button>
+
+      <button id="close-nav-sheet-btn" type="button"
+              class="w-full pt-2 text-xs text-ink-muted hover:text-ink transition">
+        取消
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       弹窗 3：微信分享引导遮罩层（指向右上角 “···”）
+  ====================================================================== -->
+  <div id="wx-share-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex flex-col justify-between p-6 text-white">
+    <!-- 右上角指向箭头 -->
+    <div class="flex flex-col items-end pr-2 pt-1">
+      <svg class="w-16 h-16 text-champagne-light animate-bounce" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 64 64">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M16 48 C28 36, 40 24, 52 10 M38 10 L52 10 L52 24" />
+      </svg>
+      <div class="mt-2 max-w-xs text-right space-y-2 bg-white/10 border border-champagne-light/40 rounded-2xl p-4 backdrop-blur-md">
+        <p class="text-sm font-semibold text-champagne-light">微信分享指引</p>
+        <p class="text-xs leading-relaxed text-white/90">
+          1. 点击微信右上角 <span class="inline-block px-1.5 py-0.5 bg-white/20 rounded font-bold">···</span> 按钮
+        </p>
+        <p class="text-xs leading-relaxed text-white/90">
+          2. 选择 <span class="text-champagne-light font-medium">“发送给朋友”</span> 或 <span class="text-champagne-light font-medium">“分享到朋友圈”</span>，即可生成精美婚礼邀请卡片！
+        </p>
+      </div>
+    </div>
+
+    <!-- 中央卡片预览与复制链接 -->
+    <div class="max-w-sm w-full mx-auto bg-ivory-card text-ink rounded-2xl p-5 shadow-2xl border border-champagne text-center space-y-3">
+      <p class="text-xs text-champagne-dark tracking-widest">微信分享卡片预览</p>
+      <div class="flex items-center gap-3 text-left bg-ivory-warm p-3 rounded-xl border border-champagne/25">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=200&q=80" alt="分享缩略图" class="w-14 h-14 rounded-lg object-cover shrink-0" />
+        <div class="min-w-0">
+          <p class="text-xs font-semibold text-ink truncate">我们结婚啦 | 黄洁 &amp; 孙君君的婚礼邀请</p>
+          <p class="text-[11px] text-ink-muted line-clamp-2 mt-0.5">2027年1月23日，诚邀您见证我们的幸福时刻</p>
+        </div>
+      </div>
+      <div class="flex gap-2 pt-1">
+        <button id="copy-link-btn" type="button" class="btn-champagne flex-1 py-2.5 rounded-full text-xs font-medium">
+          复制邀请函链接
+        </button>
+        <button id="close-wx-share-btn" type="button" class="px-5 py-2.5 rounded-full text-xs border border-ink-light/40 text-ink-muted">
+          我知道了
+        </button>
+      </div>
+    </div>
+
+    <div class="h-4"></div>
+  </div>
+
+  <!-- =====================================================================
+       弹窗 4：新人管理员密码校验模态框（仅新人自己可编辑照片）
+  ====================================================================== -->
+  <div id="admin-auth-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="w-full max-w-sm bg-ivory-card border border-champagne/50 rounded-2xl p-6 shadow-2xl space-y-4">
+      <div class="text-center">
+        <h3 class="text-base font-semibold text-ink">新人专属编辑权限验证</h3>
+        <p class="text-xs text-ink-muted mt-1">请输入新人管理密码以开启封面及相册上传权限</p>
+        <p class="text-[11px] text-champagne-dark mt-1">默认管理密码：<span class="font-mono font-semibold">20270123</span></p>
+      </div>
+      <input id="admin-pwd-input" type="password" placeholder="请输入管理密码"
+             class="w-full px-4 py-2.5 rounded-xl bg-ivory border border-champagne/40 text-sm text-center tracking-widest focus:outline-none focus:border-champagne" />
+      <div class="flex gap-2.5">
+        <button id="admin-pwd-cancel" type="button" class="flex-1 py-2.5 rounded-full text-xs border border-ink-light/40 text-ink-muted">
+          取消
+        </button>
+        <button id="admin-pwd-confirm" type="button" class="btn-champagne flex-1 py-2.5 rounded-full text-xs font-medium">
+          解锁编辑
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       核心交互逻辑脚本（配置中心 / 音乐合成器 / 花瓣粒子 / 本地存储 / 灯箱 / 导航）
+  ====================================================================== -->
+  <script>
+    /**
+     * =====================================================================
+     * 1. 核心婚礼基础信息配置（方便一键替换）
+     * =====================================================================
+     */
+    const WEDDING_CONFIG = {
+      groom: "黄洁",
+      bride: "孙君君",
+      dateDisplay: "2027年1月23日 · 星期六 中午12:00",
+      targetTimestamp: "2027-01-23T12:00:00+08:00",
+      venueName: "新江安大酒店",
+      fullAddress: "江苏省南通市如皋市江安镇新江安大酒店",
+      adminPassword: "20270123", // 新人专属管理密码
+      defaultCoverImg: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85",
+      defaultGallery: [
+        {
+          id: "def-1",
+          url: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85",
+          caption: "执子之手 · 与子偕老"
+        },
+        {
+          id: "def-2",
+          url: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=85",
+          caption: "爱意随风起 · 风止意难平"
+        },
+        {
+          id: "def-3",
+          url: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=85",
+          caption: "晨光微露 · 满眼皆是你"
+        },
+        {
+          id: "def-4",
+          url: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=85",
+          caption: "星河滚烫 · 你是人间理想"
+        },
+        {
+          id: "def-5",
+          url: "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85",
+          caption: "一屋两人 · 三餐四季"
+        },
+        {
+          id: "def-6",
+          url: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=85",
+          caption: "往后余生 · 尽是我爱你"
+        }
+      ],
+      defaultWishes: [
+        {
+          id: "w-1",
+          name: "伴郎团 & 伴娘团",
+          message: "从校服到婚纱，见证了黄洁和孙君君一路走来的点点滴滴！新婚快乐，永远幸福！",
+          time: "置顶祝福",
+          isNew: false
+        },
+        {
+          id: "w-2",
+          name: "家人亲友",
+          message: "喜结良缘，百年好合！愿你们在未来的日子里互敬互爱，携手共创美满小家。",
+          time: "精选祝福",
+          isNew: false
+        },
+        {
+          id: "w-3",
+          name: "大学挚友",
+          message: "终于等到你们的婚礼啦！1月23日新江安大酒店不见不散，祝新婚快乐，早生贵子！",
+          time: "精选祝福",
+          isNew: false
+        }
+      ]
+    };
+
+    const STORAGE_KEYS = {
+      COVER: "wedding_hj_sjj_cover_v1",
+      GALLERY: "wedding_hj_sjj_gallery_v1",
+      WISHES: "wedding_hj_sjj_wishes_v1",
+      RSVP: "wedding_hj_sjj_rsvp_v1",
+      MUSIC: "wedding_hj_sjj_music_v1",
+      ADMIN: "wedding_hj_sjj_admin_v1"
+    };
+
+    /**
+     * =====================================================================
+     * 2. 全局 Toast 轻提示工具（替代原生 alert）
+     * =====================================================================
+     */
+    function showToast(msg, type = "info") {
+      const container = document.getElementById("toast-container");
+      const toast = document.createElement("div");
+      const borderClass = type === "error" ? "border-red-300 bg-red-50/95 text-red-800" : "border-champagne bg-ivory-card/95 text-ink";
+      toast.className = `px-4 py-2.5 rounded-full border ${borderClass} shadow-luxury text-xs font-medium tracking-wide transition-all duration-300 opacity-0 -translate-y-2 backdrop-blur-md`;
+      toast.textContent = msg;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove("opacity-0", "-translate-y-2");
+      });
+
+      setTimeout(() => {
+        toast.classList.add("opacity-0", "-translate-y-2");
+        setTimeout(() => toast.remove(), 300);
+      }, 2600);
+    }
+
+    /**
+     * =====================================================================
+     * 3. 浪漫婚礼钢琴八音盒背景音乐引擎（Web Audio API 零外部依赖稳定发声）
+     * =====================================================================
+     */
+    class RomanticWeddingMusic {
+      constructor() {
+        this.ctx = null;
+        this.isPlaying = false;
+        this.timer = null;
+        this.step = 0;
+        // 卡农（Canon in D）舒缓浪漫分解和弦旋律序列（Hz）
+        this.melody = [
+          // D major -> A major -> Bm -> F#m -> G -> D -> G -> A
+          587.33, 440.00, 369.99, 440.00,
+          554.37, 440.00, 329.63, 440.00,
+          493.88, 369.99, 293.66, 369.99,
+          440.00, 369.99, 277.18, 369.99,
+          392.00, 293.66, 246.94, 293.66,
+          369.99, 293.66, 220.00, 293.66,
+          392.00, 293.66, 246.94, 293.66,
+          440.00, 329.63, 277.18, 329.63
+        ];
+      }
+
+      initContext() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          this.ctx = new AudioCtx();
+        }
+        if (this.ctx.state === "suspended") {
+          this.ctx.resume();
+        }
+      }
+
+      playNote(freq) {
+        if (!this.ctx || !this.isPlaying) return;
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(freq, now);
+
+        // 柔和钢琴/八音盒包络
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.065, now + 0.06);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.45);
+
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+
+        osc.start(now);
+        osc.stop(now + 1.5);
+      }
+
+      start() {
+        try {
+          this.initContext();
+          if (this.isPlaying) return;
+          this.isPlaying = true;
+          this.updateUI();
+          localStorage.setItem(STORAGE_KEYS.MUSIC, "on");
+
+          const tick = () => {
+            if (!this.isPlaying) return;
+            const freq = this.melody[this.step % this.melody.length];
+            this.playNote(freq);
+            this.step++;
+            this.timer = setTimeout(tick, 680);
+          };
+          tick();
+        } catch (e) {
+          console.warn("Audio start deferred:", e);
+        }
+      }
+
+      pause() {
+        this.isPlaying = false;
+        if (this.timer) clearTimeout(this.timer);
+        this.updateUI();
+        localStorage.setItem(STORAGE_KEYS.MUSIC, "off");
+      }
+
+      toggle() {
+        if (this.isPlaying) {
+          this.pause();
+          showToast("背景音乐已暂停");
+        } else {
+          this.start();
+          showToast("正在播放浪漫婚礼旋律 ♪");
+        }
+      }
+
+      updateUI() {
+        const disc = document.getElementById("music-disc");
+        const iconPlay = document.getElementById("music-icon-play");
+        const iconPause = document.getElementById("music-icon-pause");
+        const label = document.getElementById("music-label");
+
+        if (this.isPlaying) {
+          disc.classList.add("music-spinning");
+          iconPlay.classList.remove("hidden");
+          iconPause.classList.add("hidden");
+          label.textContent = "浪漫旋律";
+        } else {
+          disc.classList.remove("music-spinning");
+          iconPlay.classList.add("hidden");
+          iconPause.classList.remove("hidden");
+          label.textContent = "已暂停";
+        }
+      }
+    }
+
+    const bgmPlayer = new RomanticWeddingMusic();
+
+    /**
+     * =====================================================================
+     * 4. 封面花瓣飘落 Canvas 粒子系统
+     * =====================================================================
+     */
+    function initPetalParticles() {
+      const canvas = document.getElementById("petal-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      let width = 0;
+      let height = 0;
+      let petals = [];
+
+      function resize() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        width = canvas.width = rect.width;
+        height = canvas.height = rect.height;
+      }
+
+      function createPetal() {
+        const colors = [
+          "rgba(242, 226, 226, 0.78)",
+          "rgba(216, 167, 167, 0.72)",
+          "rgba(232, 213, 181, 0.75)",
+          "rgba(255, 253, 249, 0.8)"
+        ];
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height - height,
+          size: Math.random() * 6 + 5,
+          speedY: Math.random() * 0.9 + 0.55,
+          speedX: Math.random() * 0.8 - 0.4,
+          angle: Math.random() * Math.PI * 2,
+          spin: (Math.random() - 0.5) * 0.03,
+          swing: Math.random() * 1.5 + 0.5,
+          swingOffset: Math.random() * Math.PI * 2,
+          color: colors[Math.floor(Math.random() * colors.length)]
+        };
+      }
+
+      resize();
+      window.addEventListener("resize", resize);
+
+      const count = window.innerWidth < 640 ? 22 : 34;
+      for (let i = 0; i < count; i++) {
+        const p = createPetal();
+        p.y = Math.random() * height;
+        petals.push(p);
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, width, height);
+        petals.forEach((p) => {
+          p.y += p.speedY;
+          p.x += p.speedX + Math.sin(p.y * 0.015 + p.swingOffset) * 0.45;
+          p.angle += p.spin;
+
+          if (p.y > height + 20) {
+            p.y = -15;
+            p.x = Math.random() * width;
+          }
+
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.angle);
+          ctx.fillStyle = p.color;
+          // 绘制唯美花瓣心形曲线
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.bezierCurveTo(-p.size, -p.size * 0.8, -p.size * 0.5, -p.size * 1.8, 0, -p.size * 1.3);
+          ctx.bezierCurveTo(p.size * 0.5, -p.size * 1.8, p.size, -p.size * 0.8, 0, 0);
+          ctx.fill();
+          ctx.restore();
+        });
+        requestAnimationFrame(animate);
+      }
+      animate();
+    }
+
+    /**
+     * =====================================================================
+     * 5. 爱情倒计时（含 3D 翻转数字切换与婚礼已过兜底）
+     * =====================================================================
+     */
+    function initCountdown() {
+      const targetTime = new Date(WEDDING_CONFIG.targetTimestamp).getTime();
+      const elDays = document.getElementById("cd-days");
+      const elHours = document.getElementById("cd-hours");
+      const elMins = document.getElementById("cd-mins");
+      const elSecs = document.getElementById("cd-secs");
+      const activeBox = document.getElementById("countdown-active-box");
+      const passedBox = document.getElementById("countdown-passed-box");
+      const marriedDaysEl = document.getElementById("married-days-count");
+
+      let prev = { d: "", h: "", m: "", s: "" };
+
+      function updateDigitWithFlip(el, newVal, key) {
+        if (prev[key] !== newVal) {
+          el.classList.add("flipping");
+          setTimeout(() => {
+            el.textContent = newVal;
+            el.classList.remove("flipping");
+          }, 220);
+          prev[key] = newVal;
+        }
+      }
+
+      function tick() {
+        const now = Date.now();
+        const diff = targetTime - now;
+
+        if (diff <= 0) {
+          activeBox.classList.add("hidden");
+          passedBox.classList.remove("hidden");
+          const passedDays = Math.max(1, Math.floor(Math.abs(diff) / (1000 * 60 * 60 * 24)));
+          marriedDaysEl.textContent = passedDays;
+          return;
+        }
+
+        const days = String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, "0");
+        const hours = String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, "0");
+        const mins = String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, "0");
+        const secs = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
+
+        updateDigitWithFlip(elDays, days, "d");
+        updateDigitWithFlip(elHours, hours, "h");
+        updateDigitWithFlip(elMins, mins, "m");
+        updateDigitWithFlip(elSecs, secs, "s");
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    /**
+     * =====================================================================
+     * 6. 图片智能压缩工具（Canvas 等比缩放，防止 localStorage 超限）
+     * =====================================================================
+     */
+    function compressImageFile(file, maxWidth = 1100, quality = 0.78) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onload = () => {
+            let w = img.width;
+            let h = img.height;
+            if (w > maxWidth) {
+              h = Math.round((h * maxWidth) / w);
+              w = maxWidth;
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, w, h);
+            resolve(canvas.toDataURL("image/jpeg", quality));
+          };
+          img.onerror = reject;
+          img.src = e.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    /**
+     * =====================================================================
+     * 7. 新人管理员权限控制 + 封面更换 + 相册管理 & Lightbox
+     * =====================================================================
+     */
+    let isAdminUnlocked = sessionStorage.getItem(STORAGE_KEYS.ADMIN) === "true";
+    let galleryPhotos = [];
+    let currentLightboxIndex = 0;
+
+    function loadGalleryFromStorage() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEYS.GALLERY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            galleryPhotos = parsed;
+            return;
+          }
+        }
+      } catch (e) {
+        console.warn("Read gallery error:", e);
+      }
+      galleryPhotos = [...WEDDING_CONFIG.defaultGallery];
+    }
+
+    function saveGalleryToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.GALLERY, JSON.stringify(galleryPhotos));
+        return true;
+      } catch (e) {
+        showToast("浏览器本地存储空间已满，请删除部分旧照片后再试", "error");
+        return false;
+      }
+    }
+
+    function updateAdminUI() {
+      const statusText = document.getElementById("admin-status-text");
+      const coverTools = document.getElementById("cover-admin-tools");
+      const galleryAdminBar = document.getElementById("gallery-admin-bar");
+
+      if (isAdminUnlocked) {
+        statusText.textContent = "退出编辑";
+        coverTools.classList.remove("hidden");
+        coverTools.classList.add("flex");
+        galleryAdminBar.classList.remove("hidden");
+      } else {
+        statusText.textContent = "新人管理";
+        coverTools.classList.add("hidden");
+        coverTools.classList.remove("flex");
+        galleryAdminBar.classList.add("hidden");
+      }
+      renderGalleryGrid();
+    }
+
+    function renderGalleryGrid() {
+      const grid = document.getElementById("gallery-grid");
+      grid.innerHTML = "";
+
+      galleryPhotos.forEach((photo, idx) => {
+        const card = document.createElement("div");
+        card.className = "group relative aspect-[3/4] rounded-2xl overflow-hidden bg-ivory-warm border border-champagne/30 shadow-luxury cursor-pointer";
+
+        const img = document.createElement("img");
+        img.src = photo.url;
+        img.alt = photo.caption || `婚纱照 ${idx + 1}`;
+        img.loading = "lazy";
+        img.onerror = function () {
+          this.src = "https://placehold.co/600x800/F2E2E2/4A3F3B?text=Wedding+Photo";
+        };
+        img.className = "w-full h-full object-cover transition-transform duration-700 group-hover:scale-105";
+        img.addEventListener("click", () => openLightbox(idx));
+
+        // 底部柔和渐变字幕
+        const overlay = document.createElement("div");
+        overlay.className = "absolute inset-x-0 bottom-0 p-2.5 bg-gradient-to-t from-black/55 via-black/20 to-transparent pointer-events-none";
+        overlay.innerHTML = `<p class="text-[11px] text-white/95 truncate">${photo.caption || "甜蜜瞬间"}</p>`;
+
+        card.appendChild(img);
+        card.appendChild(overlay);
+
+        // 仅管理员模式下显示删除按钮
+        if (isAdminUnlocked) {
+          const delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.title = "删除此照片";
+          delBtn.className = "absolute top-2 right-2 z-10 w-7 h-7 rounded-full bg-black/60 text-white hover:bg-red-600 flex items-center justify-center transition shadow";
+          delBtn.innerHTML = `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>`;
+          delBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            if (galleryPhotos.length <= 1) {
+              showToast("相册至少保留 1 张照片哦", "error");
+              return;
+            }
+            galleryPhotos.splice(idx, 1);
+            saveGalleryToStorage();
+            renderGalleryGrid();
+            showToast("照片已删除");
+          });
+          card.appendChild(delBtn);
+        }
+
+        grid.appendChild(card);
+      });
+    }
+
+    // Lightbox 灯箱控制
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      updateLightboxView();
+      document.getElementById("lightbox-modal").classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox-modal").classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    function updateLightboxView() {
+      const item = galleryPhotos[currentLightboxIndex];
+      if (!item) return;
+      const img = document.getElementById("lightbox-img");
+      const counter = document.getElementById("lightbox-counter");
+      const caption = document.getElementById("lightbox-caption");
+
+      img.style.opacity = "0.4";
+      setTimeout(() => {
+        img.src = item.url;
+        img.style.opacity = "1";
+      }, 120);
+
+      counter.textContent = `${currentLightboxIndex + 1} / ${galleryPhotos.length}`;
+      caption.textContent = item.caption || "左右滑动或点击箭头浏览";
+    }
+
+    function prevPhoto() {
+      currentLightboxIndex = (currentLightboxIndex - 1 + galleryPhotos.length) % galleryPhotos.length;
+      updateLightboxView();
+    }
+
+    function nextPhoto() {
+      currentLightboxIndex = (currentLightboxIndex + 1) % galleryPhotos.length;
+      updateLightboxView();
+    }
+
+    /**
+     * =====================================================================
+     * 8. 祝福墙渲染 & 出席回执表单逻辑
+     * =====================================================================
+     */
+    let wishesList = [];
+
+    function loadWishes() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEYS.WISHES);
+        if (saved) {
+          wishesList = JSON.parse(saved);
+          return;
+        }
+      } catch (e) {}
+      wishesList = [...WEDDING_CONFIG.defaultWishes];
+    }
+
+    function saveWishes() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.WISHES, JSON.stringify(wishesList));
+      } catch (e) {}
+    }
+
+    function addWishItem(name, message) {
+      const cleanName = (name || "匿名亲友").trim();
+      const cleanMsg = (message || "").trim();
+      if (!cleanMsg) return;
+
+      const now = new Date();
+      const timeStr = `${now.getMonth() + 1}月${now.getDate()}日 ${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
+
+      wishesList.unshift({
+        id: "w-" + Date.now(),
+        name: cleanName,
+        message: cleanMsg,
+        time: timeStr,
+        isNew: true
+      });
+      saveWishes();
+      renderWishes();
+    }
+
+    function renderWishes() {
+      const container = document.getElementById("wishes-list");
+      container.innerHTML = "";
+
+      wishesList.forEach((item) => {
+        const div = document.createElement("div");
+        div.className = "bg-ivory-card border border-champagne/25 rounded-2xl p-4 shadow-sm transition hover:border-champagne/50";
+        div.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-1.5">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-dustyrose-light/70 text-dustyrose-dark text-xs font-semibold flex items-center justify-center">
+                ${escapeHtml(item.name.charAt(0))}
+              </span>
+              <span class="text-xs sm:text-sm font-semibold text-ink">${escapeHtml(item.name)}</span>
+              ${item.isNew ? '<span class="text-[10px] px-2 py-0.5 rounded-full bg-champagne text-white">最新祝福</span>' : ''}
+            </div>
+            <span class="text-[11px] text-ink-light">${escapeHtml(item.time)}</span>
+          </div>
+          <p class="text-xs sm:text-sm text-ink-muted leading-relaxed pl-8">${escapeHtml(item.message)}</p>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function initRSVP() {
+      const form = document.getElementById("rsvp-form");
+      const successCard = document.getElementById("rsvp-success-card");
+      const summaryText = document.getElementById("rsvp-summary-text");
+      const editAgainBtn = document.getElementById("rsvp-edit-again-btn");
+
+      // 检查是否已有提交记录
+      try {
+        const savedRsvp = JSON.parse(localStorage.getItem(STORAGE_KEYS.RSVP));
+        if (savedRsvp && savedRsvp.name) {
+          form.classList.add("hidden");
+          successCard.classList.remove("hidden");
+          summaryText.textContent = `贵宾：${savedRsvp.name}（${savedRsvp.guests}） · 联系电话：${savedRsvp.phone}`;
+        }
+      } catch (e) {}
+
+      // 快捷祝福填充
+      document.querySelectorAll(".quick-wish-chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.getElementById("rsvp-wish").value = btn.getAttribute("data-quick-wish");
+        });
+      });
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const nameInput = document.getElementById("rsvp-name");
+        const guestsInput = document.getElementById("rsvp-guests");
+        const phoneInput = document.getElementById("rsvp-phone");
+        const wishInput = document.getElementById("rsvp-wish");
+
+        const errName = document.getElementById("err-name");
+        const errPhone = document.getElementById("err-phone");
+
+        const name = nameInput.value.trim();
+        const guests = guestsInput.value;
+        const phone = phoneInput.value.trim();
+        const wish = wishInput.value.trim();
+
+        let valid = true;
+        if (!name) {
+          errName.classList.remove("hidden");
+          valid = false;
+        } else {
+          errName.classList.add("hidden");
+        }
+
+        if (!/^1[3-9]\d{9}$/.test(phone)) {
+          errPhone.classList.remove("hidden");
+          valid = false;
+        } else {
+          errPhone.classList.add("hidden");
+        }
+
+        if (!valid) {
+          showToast("请完善必填的姓名和正确手机号", "error");
+          return;
+        }
+
+        const rsvpData = { name, guests, phone, wish, submittedAt: Date.now() };
+        localStorage.setItem(STORAGE_KEYS.RSVP, JSON.stringify(rsvpData));
+
+        if (wish) {
+          addWishItem(name, wish);
+        } else {
+          addWishItem(name, `已确认${guests}，准时出席黄洁 & 孙君君的婚礼盛宴！`);
+        }
+
+        form.classList.add("hidden");
+        successCard.classList.remove("hidden");
+        summaryText.textContent = `贵宾：${name}（${guests}） · 联系电话：${phone}`;
+        showToast("回执提交成功，感谢您的祝福！");
+      });
+
+      editAgainBtn.addEventListener("click", () => {
+        successCard.classList.add("hidden");
+        form.classList.remove("hidden");
+      });
+    }
+
+    /**
+     * =====================================================================
+     * 9. 右侧悬浮圆点导航 & 全局滚动渐入监听
+     * =====================================================================
+     */
+    function initNavigationAndReveal() {
+      const sections = Array.from(document.querySelectorAll("header[id], section[id], footer[id]"));
+      const navContainer = document.getElementById("side-dot-nav");
+
+      sections.forEach((sec, index) => {
+        const title = sec.getAttribute("data-title") || `板块 ${index + 1}`;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.setAttribute("aria-label", `跳转至${title}`);
+        btn.className = "group flex items-center gap-2 focus:outline-none";
+        btn.innerHTML = `
+          <span class="opacity-0 group-hover:opacity-100 transition-opacity duration-200 px-2 py-0.5 rounded bg-ink/80 text-white text-[10px] tracking-wider pointer-events-none whitespace-nowrap">
+            ${title}
+          </span>
+          <span data-dot-index="${index}" class="nav-dot block w-2 h-2 rounded-full bg-champagne/40 border border-champagne/70 transition-all duration-300"></span>
+        `;
+        btn.addEventListener("click", () => {
+          sec.scrollIntoView({ behavior: "smooth" });
+        });
+        navContainer.appendChild(btn);
+      });
+
+      const dots = Array.from(document.querySelectorAll(".nav-dot"));
+
+      function updateActiveDot() {
+        const scrollPos = window.scrollY + window.innerHeight * 0.42;
+        let activeIdx = 0;
+        sections.forEach((sec, idx) => {
+          if (scrollPos >= sec.offsetTop) {
+            activeIdx = idx;
+          }
+        });
+
+        dots.forEach((dot, idx) => {
+          if (idx === activeIdx) {
+            dot.classList.remove("w-2", "h-2", "bg-champagne/40");
+            dot.classList.add("w-2.5", "h-2.5", "bg-champagne", "scale-125", "shadow-gold-glow");
+          } else {
+            dot.classList.add("w-2", "h-2", "bg-champagne/40");
+            dot.classList.remove("w-2.5", "h-2.5", "bg-champagne", "scale-125", "shadow-gold-glow");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", updateActiveDot, { passive: true });
+      updateActiveDot();
+
+      // 滚动进入视口渐入动画
+      const revealEls = document.querySelectorAll(".reveal-section, .reveal-left, .reveal-right");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      revealEls.forEach((el) => observer.observe(el));
+    }
+
+    /**
+     * =====================================================================
+     * 10. 剪贴板兼容复制工具
+     * =====================================================================
+     */
+    function copyTextToClipboard(text, successMsg) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (err) {
+        showToast("复制失败，请手动长按复制", "error");
+      }
+      document.body.removeChild(textarea);
+    }
+
+    /**
+     * =====================================================================
+     * 11. 页面初始化与事件绑定
+     * =====================================================================
+     */
+    window.addEventListener("DOMContentLoaded", () => {
+      // 同步配置文本
+      document.getElementById("cover-groom").textContent = WEDDING_CONFIG.groom;
+      document.getElementById("cover-bride").textContent = WEDDING_CONFIG.bride;
+      document.getElementById("cover-date-text").textContent = WEDDING_CONFIG.dateDisplay;
+      document.getElementById("cover-venue-text").textContent = WEDDING_CONFIG.fullAddress;
+      document.getElementById("venue-address-text").textContent = WEDDING_CONFIG.fullAddress;
+
+      // 恢复自定义封面背景
+      const savedCover = localStorage.getItem(STORAGE_KEYS.COVER);
+      if (savedCover) {
+        document.getElementById("cover-bg-img").src = savedCover;
+      }
+
+      // 初始化花瓣粒子、倒计时、相册、祝福墙、回执、导航
+      initPetalParticles();
+      initCountdown();
+      loadGalleryFromStorage();
+      updateAdminUI();
+      loadWishes();
+      renderWishes();
+      initRSVP();
+      initNavigationAndReveal();
+
+      // 音乐播放按钮事件 & 微信首次触摸自动激活音乐
+      const musicBtn = document.getElementById("music-toggle-btn");
+      musicBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        bgmPlayer.toggle();
+      });
+
+      const savedMusicPref = localStorage.getItem(STORAGE_KEYS.MUSIC);
+      if (savedMusicPref !== "off") {
+        const autoUnlockAudio = () => {
+          if (!bgmPlayer.isPlaying && localStorage.getItem(STORAGE_KEYS.MUSIC) !== "off") {
+            bgmPlayer.start();
+          }
+          document.removeEventListener("touchstart", autoUnlockAudio);
+          document.removeEventListener("click", autoUnlockAudio);
+        };
+        document.addEventListener("touchstart", autoUnlockAudio, { once: true });
+        document.addEventListener("click", autoUnlockAudio, { once: true });
+      } else {
+        bgmPlayer.updateUI();
+      }
+
+      // 管理员验证弹窗逻辑
+      const adminToggleBtn = document.getElementById("admin-toggle-btn");
+      const adminModal = document.getElementById("admin-auth-modal");
+      const adminPwdInput = document.getElementById("admin-pwd-input");
+
+      adminToggleBtn.addEventListener("click", () => {
+        if (isAdminUnlocked) {
+          isAdminUnlocked = false;
+          sessionStorage.removeItem(STORAGE_KEYS.ADMIN);
+          updateAdminUI();
+          showToast("已退出新人编辑模式");
+        } else {
+          adminPwdInput.value = "";
+          adminModal.classList.remove("hidden");
+          setTimeout(() => adminPwdInput.focus(), 100);
+        }
+      });
+
+      document.getElementById("admin-pwd-cancel").addEventListener("click", () => {
+        adminModal.classList.add("hidden");
+      });
+
+      document.getElementById("admin-pwd-confirm").addEventListener("click", () => {
+        if (adminPwdInput.value.trim() === WEDDING_CONFIG.adminPassword) {
+          isAdminUnlocked = true;
+          sessionStorage.setItem(STORAGE_KEYS.ADMIN, "true");
+          adminModal.classList.add("hidden");
+          updateAdminUI();
+          showToast("验证通过！已开启封面与相册编辑权限");
+        } else {
+          showToast("密码错误，默认密码为 20270123", "error");
+        }
+      });
+
+      // 封面图片上传与恢复默认
+      document.getElementById("cover-upload-input").addEventListener("change", async (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        try {
+          showToast("正在优化压缩封面图...");
+          const compressed = await compressImageFile(file, 1280, 0.82);
+          localStorage.setItem(STORAGE_KEYS.COVER, compressed);
+          document.getElementById("cover-bg-img").src = compressed;
+          showToast("封面背景图已更新并保存！");
+        } catch (err) {
+          showToast("图片过大或存储已满，请换一张较小的图片", "error");
+        }
+        e.target.value = "";
+      });
+
+      document.getElementById("cover-reset-btn").addEventListener("click", () => {
+        localStorage.removeItem(STORAGE_KEYS.COVER);
+        document.getElementById("cover-bg-img").src = WEDDING_CONFIG.defaultCoverImg;
+        showToast("已恢复默认浪漫封面图");
+      });
+
+      // 相册多选批量上传与重置
+      document.getElementById("gallery-upload-input").addEventListener("change", async (e) => {
+        const files = Array.from(e.target.files || []);
+        if (!files.length) return;
+        showToast(`正在处理 ${files.length} 张照片...`);
+        let successCount = 0;
+
+        for (const file of files) {
+          try {
+            const compressed = await compressImageFile(file, 1000, 0.78);
+            galleryPhotos.unshift({
+              id: "up-" + Date.now() + "-" + Math.random().toString(36).slice(2, 6),
+              url: compressed,
+              caption: "幸福瞬间 · " + WEDDING_CONFIG.groom + " & " + WEDDING_CONFIG.bride
+            });
+            if (saveGalleryToStorage()) {
+              successCount++;
+            } else {
+              galleryPhotos.shift();
+              break;
+            }
+          } catch (err) {
+            console.warn(err);
+          }
+        }
+        renderGalleryGrid();
+        if (successCount > 0) {
+          showToast(`成功添加 ${successCount} 张婚纱照！`);
+        }
+        e.target.value = "";
+      });
+
+      document.getElementById("gallery-reset-btn").addEventListener("click", () => {
+        localStorage.removeItem(STORAGE_KEYS.GALLERY);
+        galleryPhotos = [...WEDDING_CONFIG.defaultGallery];
+        renderGalleryGrid();
+        showToast("已恢复默认婚纱相册");
+      });
+
+      // Lightbox 灯箱按钮与触控滑动手势
+      document.getElementById("lightbox-close-btn").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox-prev-btn").addEventListener("click", prevPhoto);
+      document.getElementById("lightbox-next-btn").addEventListener("click", nextPhoto);
+      document.getElementById("lightbox-modal").addEventListener("click", (e) => {
+        if (e.target.id === "lightbox-modal" || e.target.id === "lightbox-touch-area") {
+          closeLightbox();
+        }
+      });
+
+      let touchStartX = 0;
+      const touchArea = document.getElementById("lightbox-touch-area");
+      touchArea.addEventListener("touchstart", (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      touchArea.addEventListener("touchend", (e) => {
+        const diffX = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(diffX) > 45) {
+          if (diffX > 0) prevPhoto();
+          else nextPhoto();
+        }
+      }, { passive: true });
+
+      document.addEventListener("keydown", (e) => {
+        const lb = document.getElementById("lightbox-modal");
+        if (lb.classList.contains("hidden")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") prevPhoto();
+        if (e.key === "ArrowRight") nextPhoto();
+      });
+
+      // 一键导航抽屉链接配置
+      const encodedAddr = encodeURIComponent(WEDDING_CONFIG.fullAddress);
+      const encodedName = encodeURIComponent(WEDDING_CONFIG.venueName);
+      document.getElementById("nav-amap-link").href = `https://uri.amap.com/search?keyword=${encodedAddr}&callnative=1`;
+      document.getElementById("nav-baidu-link").href = `https://api.map.baidu.com/geocoder?address=${encodedAddr}&output=html&src=webapp.wedding`;
+      document.getElementById("nav-apple-link").href = `https://maps.apple.com/?q=${encodedAddr}`;
+
+      const navModal = document.getElementById("nav-sheet-modal");
+      document.getElementById("open-nav-sheet-btn").addEventListener("click", () => navModal.classList.remove("hidden"));
+      document.getElementById("close-nav-sheet-btn").addEventListener("click", () => navModal.classList.add("hidden"));
+      navModal.addEventListener("click", (e) => {
+        if (e.target === navModal) navModal.classList.add("hidden");
+      });
+      document.getElementById("copy-address-btn").addEventListener("click", () => {
+        copyTextToClipboard(WEDDING_CONFIG.fullAddress, "酒店精确地址已复制到剪贴板");
+        navModal.classList.add("hidden");
+      });
+
+      // 祝福墙直接发送
+      document.getElementById("wall-send-btn").addEventListener("click", () => {
+        const sender = document.getElementById("wall-sender-input");
+        const msg = document.getElementById("wall-msg-input");
+        if (!msg.value.trim()) {
+          showToast("请先输入祝福语再发送哦", "error");
+          return;
+        }
+        addWishItem(sender.value || "亲友宾客", msg.value);
+        msg.value = "";
+        showToast("祝福已成功上墙！");
+      });
+
+      // 微信分享引导弹窗 & 回到顶部
+      const wxModal = document.getElementById("wx-share-modal");
+      document.getElementById("share-friend-btn").addEventListener("click", () => wxModal.classList.remove("hidden"));
+      document.getElementById("close-wx-share-btn").addEventListener("click", () => wxModal.classList.add("hidden"));
+      wxModal.addEventListener("click", (e) => {
+        if (e.target === wxModal) wxModal.classList.add("hidden");
+      });
+
+      document.getElementById("copy-link-btn").addEventListener("click", () => {
+        copyTextToClipboard(window.location.href, "邀请函链接已复制，可直接粘贴发送给微信好友");
+      });
+
+      document.getElementById("back-to-top-btn").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  </script>
+</body>
+</html>
